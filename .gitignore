@@ -4,3 +4,5 @@
 /jquery.selectlist.js
 /jquery.selectlist.min.js
 /jquery.selectlist.pack.js
+config.bat
+node_modules
